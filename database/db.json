@@ -1,0 +1,215 @@
+{
+  "tickets": [
+    {
+      "id": "9126a142-cef1-4d7a-925b-18477478798b",
+      "title": "PRUEBA EMAIL1",
+      "description": "Pruebas de integracion de sistema",
+      "status": "asignado",
+      "priority": "medium",
+      "assignedUser": "Axel Loayzaa 5to ciclo"
+    },
+    {
+      "id": "5bd5a381-d5fc-4976-bfe2-a88b9d6db27b",
+      "title": "Email prueba TEST",
+      "description": "Test nueva funcionalidad",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "084a418f-f67a-4bd5-99fa-9d44233bc29c",
+      "title": "Email prueba TEST",
+      "description": "Test nueva funcionalidad",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "087aa307-32d7-4b82-ad5c-cf364327f13a",
+      "title": "Servidor caído",
+      "description": "El servidor principal no responde",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "713493ec-4641-45b3-ae7e-c4eea832955e",
+      "title": "Servidor caído",
+      "description": "El servidor principal no responde",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "cc0b02b6-59cc-4b17-8a70-2bee1dde0718",
+      "title": "Servidor caído",
+      "description": "El servidor principal no responde",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "0e0146f0-ac8d-4a0b-bbe9-19800f4b7759",
+      "title": "Servidor caído",
+      "description": "El servidor principal no responde",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "ada5af8b-9b2b-4bbb-9745-4f405bc9d810",
+      "title": "Servidor caído",
+      "description": "El servidor principal no responde",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "33c6145e-d6ec-4bf7-bdc8-161308d30415",
+      "title": "Servidor caído",
+      "description": "El servidor principal no responde",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "b99f73ff-1b4b-44dd-b819-5323b5776bbf",
+      "title": "Servidor caído",
+      "description": "El servidor principal no responde",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "6c30312a-4963-49a8-a937-d028ddb0eee2",
+      "title": "Servidor caído",
+      "description": "El servidor principal no responde",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "91bc03b3-06a6-4f04-9b3a-f22e64d0c398",
+      "title": "Servidor caído",
+      "description": "El servidor principal no responde",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "e8a271bc-50ab-4786-b32e-0d7c5c0b05ca",
+      "title": "Servidor caído",
+      "description": "El servidor principal no responde",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    }
+  ],
+  "notifications": [
+    {
+      "id": "886a8afd-9da5-4edb-8ba4-0cdb28546fc1",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "4414ee29-6c0e-42dd-821d-6d2fe1b58a4e"
+    },
+    {
+      "id": "7d3f2c33-d5dd-499a-a83b-53b80f416db7",
+      "type": "push",
+      "message": "El ticket 4414ee29-6c0e-42dd-821d-6d2fe1b58a4e cambió a undefined",
+      "status": "pending",
+      "ticketId": "4414ee29-6c0e-42dd-821d-6d2fe1b58a4e"
+    },
+    {
+      "id": "e2fe16fb-7523-4cbb-ab51-bc636a18235b",
+      "type": "email",
+      "message": "El ticket 4414ee29-6c0e-42dd-821d-6d2fe1b58a4e fue asignado a Axel Loayza",
+      "status": "pending",
+      "ticketId": "4414ee29-6c0e-42dd-821d-6d2fe1b58a4e"
+    },
+    {
+      "id": "688c9714-4551-428c-8786-b8f9de664bec",
+      "type": "push",
+      "message": "El ticket 4414ee29-6c0e-42dd-821d-6d2fe1b58a4e cambió a asignado",
+      "status": "pending",
+      "ticketId": "4414ee29-6c0e-42dd-821d-6d2fe1b58a4e"
+    },
+    {
+      "id": "5f998a5d-67ff-456a-afc9-ec0056ee3403",
+      "type": "email",
+      "message": "Nuevo ticket creado: PRUEBA EMAIL1",
+      "status": "pending",
+      "ticketId": "9126a142-cef1-4d7a-925b-18477478798b"
+    },
+    {
+      "id": "1a8eb378-d73d-48e0-a8fd-e533bc4b2843",
+      "type": "email",
+      "message": "El ticket 9126a142-cef1-4d7a-925b-18477478798b fue asignado a undefined",
+      "status": "pending",
+      "ticketId": "9126a142-cef1-4d7a-925b-18477478798b"
+    },
+    {
+      "id": "aa89559e-cdb5-4261-8149-921270eb974c",
+      "type": "email",
+      "message": "El ticket 9126a142-cef1-4d7a-925b-18477478798b fue asignado a Axel Loayzaaaa",
+      "status": "pending",
+      "ticketId": "9126a142-cef1-4d7a-925b-18477478798b"
+    },
+    {
+      "id": "e200383f-b098-4d61-ba22-add553befc09",
+      "type": "push",
+      "message": "El ticket 9126a142-cef1-4d7a-925b-18477478798b cambió a asignado",
+      "status": "pending",
+      "ticketId": "9126a142-cef1-4d7a-925b-18477478798b"
+    },
+    {
+      "id": "ce67edf0-4a57-4725-8a57-3b624c4cf392",
+      "type": "email",
+      "message": "El ticket 9126a142-cef1-4d7a-925b-18477478798b fue asignado a Axel Loayzaa 5to ciclo",
+      "status": "pending",
+      "ticketId": "9126a142-cef1-4d7a-925b-18477478798b"
+    },
+    {
+      "id": "2e9a0b22-507a-4018-bcba-6854e4974c8d",
+      "type": "email",
+      "message": "Nuevo ticket creado: Email prueba TEST",
+      "status": "pending",
+      "ticketId": "5bd5a381-d5fc-4976-bfe2-a88b9d6db27b"
+    },
+    {
+      "id": "50cf133d-6f03-478c-a5f4-9f22efaaa066",
+      "type": "email",
+      "message": "Nuevo ticket creado: Email prueba TEST",
+      "status": "pending",
+      "ticketId": "084a418f-f67a-4bd5-99fa-9d44233bc29c"
+    },
+    {
+      "id": "846d5e36-bbd7-4d8e-83b5-b349c76e35eb",
+      "type": "email",
+      "message": "Nuevo ticket creado: Servidor caído",
+      "status": "pending",
+      "ticketId": "087aa307-32d7-4b82-ad5c-cf364327f13a"
+    },
+    {
+      "id": "71ce0719-c9bd-43ad-9843-505afbc4ad07",
+      "type": "email",
+      "message": "Nuevo ticket creado: Servidor caído",
+      "status": "pending",
+      "ticketId": "713493ec-4641-45b3-ae7e-c4eea832955e"
+    },
+    {
+      "id": "ad66b012-8c37-42a2-91cd-01ae0ea6e610",
+      "type": "email",
+      "message": "Nuevo ticket creado: Servidor caído",
+      "status": "pending",
+      "ticketId": "91bc03b3-06a6-4f04-9b3a-f22e64d0c398"
+    },
+    {
+      "id": "adb0067a-1a4d-4aeb-88af-909c92949b7d",
+      "type": "email",
+      "message": "Nuevo ticket creado: Servidor caído",
+      "status": "pending",
+      "ticketId": "e8a271bc-50ab-4786-b32e-0d7c5c0b05ca"
+    }
+  ]
+}
