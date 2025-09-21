@@ -103,6 +103,70 @@
       "status": "nuevo",
       "priority": "high",
       "assignedUser": null
+    },
+    {
+      "id": "94987ffa-ee29-482a-8cc6-6729f7b17e0c",
+      "title": "servidor 2",
+      "description": "implmentacion 2.0",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "9fbdded9-cd75-4df5-9b86-ab3bbfbec000",
+      "title": "servidor 2",
+      "description": "implmentacion 2.0",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "e9e04a0c-90c1-43f7-b0d7-aae1c8841d6a",
+      "title": "servidor 2",
+      "description": "implmentacion 2.0",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "c1f3c831-55a0-42b3-967e-d633fc73d806",
+      "title": "servidor 3",
+      "description": "implmentacion 4.0",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "7ac59803-141a-4fff-bf3c-3999fd71a21f",
+      "title": "servidor 3",
+      "description": "implmentacion 4.0",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "be23c6e7-9c2d-473a-8ad2-6d472d6e3a01",
+      "title": "servidor 3",
+      "description": "implmentacion 4.0",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "68a65098-2db4-4049-b0af-243246c0cc2e",
+      "title": "servidor 3",
+      "description": "implmentacion 4.0",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "ac7796b3-6938-4c7d-9e48-730c5cd3ca56",
+      "title": "servidor 3",
+      "description": "implmentacion 4.0",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
     }
   ],
   "notifications": [
@@ -210,6 +274,62 @@
       "message": "Nuevo ticket creado: Servidor caído",
       "status": "pending",
       "ticketId": "e8a271bc-50ab-4786-b32e-0d7c5c0b05ca"
+    },
+    {
+      "id": "558869ad-94d0-4c3f-a4fd-75c17140a575",
+      "type": "email",
+      "message": "Nuevo ticket creado: servidor 2",
+      "status": "pending",
+      "ticketId": "94987ffa-ee29-482a-8cc6-6729f7b17e0c"
+    },
+    {
+      "id": "a2f20994-2ea8-47f1-9f31-4bdfb2ecf064",
+      "type": "email",
+      "message": "Nuevo ticket creado: servidor 2",
+      "status": "pending",
+      "ticketId": "9fbdded9-cd75-4df5-9b86-ab3bbfbec000"
+    },
+    {
+      "id": "55a94edd-b7be-424d-96d3-d739b8201009",
+      "type": "email",
+      "message": "Nuevo ticket creado: servidor 2",
+      "status": "pending",
+      "ticketId": "e9e04a0c-90c1-43f7-b0d7-aae1c8841d6a"
+    },
+    {
+      "id": "565866d2-c53a-4161-908b-f2fd0a0be123",
+      "type": "email",
+      "message": "Nuevo ticket creado: servidor 3",
+      "status": "pending",
+      "ticketId": "c1f3c831-55a0-42b3-967e-d633fc73d806"
+    },
+    {
+      "id": "a1ccd786-3855-49fc-93ff-c8872facb538",
+      "type": "email",
+      "message": "Nuevo ticket creado: servidor 3",
+      "status": "pending",
+      "ticketId": "7ac59803-141a-4fff-bf3c-3999fd71a21f"
+    },
+    {
+      "id": "58ee86fc-4257-426a-a852-1c3719116dbf",
+      "type": "email",
+      "message": "Nuevo ticket creado: servidor 3",
+      "status": "pending",
+      "ticketId": "be23c6e7-9c2d-473a-8ad2-6d472d6e3a01"
+    },
+    {
+      "id": "7fb777bd-1684-4ca6-ac0f-d5dc106406ff",
+      "type": "email",
+      "message": "Nuevo ticket creado: servidor 3",
+      "status": "pending",
+      "ticketId": "68a65098-2db4-4049-b0af-243246c0cc2e"
+    },
+    {
+      "id": "86d544ff-6cd3-4cec-81bd-08050043f5ff",
+      "type": "email",
+      "message": "Nuevo ticket creado: servidor 3",
+      "status": "pending",
+      "ticketId": "ac7796b3-6938-4c7d-9e48-730c5cd3ca56"
     }
   ]
 }

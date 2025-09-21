@@ -21,7 +21,7 @@ class NotificationService {
 
     if (type === "email") {
   this.emailService.sendEmail({
-    to: "macheigth2018@gmail.com",
+    to: process.env.NOTIFICATION_EMAIL || "macheigth2018@gmail.com",
     subject: "API RESTful - Alertas del sistema de Tickets",
     htmlBody: `<h1>${message}</h1>`
   });
